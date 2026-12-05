@@ -3,6 +3,12 @@
 A comprehensive, full-stack **University Management System (UMS)** built with **Laravel** and **Tailwind CSS**. Designed to streamline academic program showcases, online student admissions, administrative screening workflows, student financial ledgers, and multi-tenant system operations.
 
 ---
+## 👨‍💻 Developed By
+
+* ** Developer:** Kamrul Hasan
+* **LinkedIn Profile:** [linkedin.com/in/kamrul-wpdev](https://www.linkedin.com/in/kamrul-wpdev/)
+
+---
 
 ## ✨ Key Features
 
