@@ -1,4 +1,3 @@
-
 # 🎓 Quickspace University — Multi-Tenant University Management & Admissions Portal
 
 A comprehensive, full-stack **University Management System (UMS)** built with **Laravel** and **Tailwind CSS**. Designed to streamline academic program showcases, online student admissions, administrative screening workflows, student financial ledgers, and multi-tenant system operations.
@@ -35,12 +34,38 @@ A comprehensive, full-stack **University Management System (UMS)** built with **
 
 ## 📸 Project Screenshots
 
-![Screenshot 1](screenshots/Screenshot_1.jpg)
-![Screenshot 2](screenshots/Screenshot_2.jpg)
-![Screenshot 3](screenshots/Screenshot_3.jpg)
-![Screenshot 4](screenshots/Screenshot_4.jpg)
-![Screenshot 5](screenshots/Screenshot_5.jpg)
-![Screenshot 6](screenshots/Screenshot_6.jpg)
+<table>
+  <tr>
+    <td width="50%">
+      <img src="screenshots/Screenshot_1.jpg" alt="Admissions Screening Portal" />
+      <p align="center"><strong>Admissions Screening Portal</strong></p>
+    </td>
+    <td width="50%">
+      <img src="screenshots/Screenshot_2.jpg" alt="Application Review & Modal" />
+      <p align="center"><strong>Application Review & Modal</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="screenshots/Screenshot_3.jpg" alt="Student Financial Ledger" />
+      <p align="center"><strong>Student Financial Ledger</strong></p>
+    </td>
+    <td width="50%">
+      <img src="screenshots/Screenshot_4.jpg" alt="Academic Programs Management" />
+      <p align="center"><strong>Academic Programs Management</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="screenshots/Screenshot_5.jpg" alt="Applicant Registration & Portal" />
+      <p align="center"><strong>Applicant Registration & Portal</strong></p>
+    </td>
+    <td width="50%">
+      <img src="screenshots/Screenshot_6.jpg" alt="Admin Dashboard Overview" />
+      <p align="center"><strong>Admin Dashboard Overview</strong></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
